@@ -3,8 +3,6 @@ For your Legion Lenovo Go S, don't come to email me to make difference versions 
 I only make versions of what I have. Not for other people.
 But I might make it when I'm not asked.
 
-# Go Panel
-
 Go Panel provides some control of the Lenovo Legion Go S from Windows. A button on the top right of the device will show this overlay in (hopefully) a BIOS like fashion. Go Panel itself is a simple Windows Forms application and has no effect on firmware.
 
 **Go Panel 2.7 by Nachoguy** | Windows x64 | C# |.NET Framework 4.8
