@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Release</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">x64</Platform>
+    <ProjectGuid>{BEBD871F-1067-4719-8704-570BA9D9659B}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>GoPanel</RootNamespace>
+    <AssemblyName>GoPanel</AssemblyName>
+    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
+    <PlatformTarget>x64</PlatformTarget>
+    <ApplicationIcon>installer\GoPanel.ico</ApplicationIcon>
+    <OutputPath>build\</OutputPath>
+    <StartupObject>Deck</StartupObject>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)' == 'Release'">
+    <Optimize>true</Optimize>
+    <DebugType>none</DebugType>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)' == 'Debug'">
+    <Optimize>false</Optimize>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <OutputPath>build\debug\</OutputPath>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Xml" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Windows.Forms" />
+    <Compile Include="src\Deck.cs" />
+    <Compile Include="src\Raw.cs" />
+    <Compile Include="src\Pad.cs" />
+    <Compile Include="src\Bios.cs" />
+    <Compile Include="src\WindowActions.cs" />
+    <Compile Include="src\Rear.cs" />
+    <Compile Include="src\Startup.cs" />
+    <None Include="tests\StartupTests.cs" />
+    <None Include="LICENSE.txt" />
+    <None Include="README.md" />
+    <None Include="build.cmd" />
+    <None Include="tests\Check.cmd" />
+    <None Include="installer\GoPanel.iss" />
+    <None Include="installer\GoPanel.ico" />
+    <None Include="installer\Artwork.cs" />
+    <None Include="installer\BuildSetup.cmd" />
+    <None Include="installer\QuickStart.txt" />
+    <None Include="installer\mark.png" />
+    <None Include="installer\side.png" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>
+

@@ -1,0 +1,39 @@
+GO PANEL   /   2.7   /   Nachoguy                        WINDOWS x64
+
+STARTUP
+Accept the MIT License in setup. To start Go Panel when you sign in,
+check Allow Go Panel to start at sign-in using Task Scheduler.
+Leaving it clear keeps your current settings, including older tasks.
+Check GoPanel in Task Scheduler Library to see the selected app path.
+You can disable the task there. A new task can run on battery.
+
+FIRST RUN
+Close games and select the connected XInput controller. Press and release
+the four requested buttons in order. Wait a second between presses.
+Do a second pass and choose Save and enable if the presses match.
+
+CONTROLS
+Top left     Start menu                 Bottom left     Touch keyboard
+Top right    Control panel              Bottom right    Task Manager
+
+Press Ctrl + Alt + F10 to open or close the panel while it is running.
+Use the D-pad to select items, A to confirm and B to go back.
+Switch tabs with Left or Right. Toggle fullscreen sends F11 once.
+Some games keep reading the controller in the background. Pause first.
+
+Y1 AND Y2
+Open Buttons. Select a paddle and press A. Use Left or Right to pick
+an action. Press A to save and press the matching paddle if asked.
+Both rear buttons start disabled. Their actions pause on this tab.
+If another program also responds, clear its competing assignment.
+In Handheld Companion mode, use Ctrl + Alt + F9 for Y1 and Ctrl + Alt
++ F11 for Y2. Direct mode does not need Handheld Companion.
+
+REMOVAL
+Exit from the Go Panel tray menu. In Windows Settings, open Apps,
+then Installed apps. Find Go Panel and choose Uninstall.
+Setup keeps your mappings and panel settings in %LOCALAPPDATA%\GoPanel.
+Uninstall removes the task it created or restores a migrated task if the
+recognized previous copy still exists. External copies stay in place.
+No drivers or firmware changes are included.
+
