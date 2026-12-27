@@ -50,7 +50,7 @@ Rear buttons
 
 On the **Buttons** tab, open either **Y1** or **Y2** and press **A** then use Left/Right to pick an action and press **A** to confirm. If a matching paddle is requested, press it. You can press **B** to cancel. Rear actions for a paddle can be tested live without activating them.
 
-![Buttons tab with separate Y1 and Y2 settings and a live input test](buttons.png)
+![Buttons tab with separate Y1 and Y2 settings and a live input test](docs/buttons.png)
 
 Games and input
 
