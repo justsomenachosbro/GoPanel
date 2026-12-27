@@ -7,8 +7,6 @@ Go Panel provides some control of the Lenovo Legion Go S from Windows. A button 
 
 **Go Panel 2.7 by Nachoguy** | Windows x64 | C# |.NET Framework 4.8
 
-![Go Panel main screen with ten commands and a help pane](./docs/main.png)
-
 Install Go Panel
 
 1. If Go Panel is running, right-click the system tray icon and pick **Exit**.
