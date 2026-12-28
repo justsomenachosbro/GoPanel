@@ -1,7 +1,8 @@
 # GoPanel
 For your Legion Lenovo Go S, don't come to email me to make difference versions of handheld.
-I only make versions of what I have. Not for other people.
-But I might make it when I'm not asked.
+I only make versions of what I have. Not for other people hopefully.
+You might need to disable Windows's Smart App Control for access to open.
+This only controls buttons on your handheld, and adds a task schedule to make the app run faster. (If you check the box in setup)
 
 Go Panel provides some control of the Lenovo Legion Go S from Windows. A button on the top right of the device will show this overlay in (hopefully) a BIOS like fashion. Go Panel itself is a simple Windows Forms application and has no effect on firmware.
 
